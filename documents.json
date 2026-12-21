@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Reembolso de una compra",
+    "body": "Podés solicitar un reembolso si devolviste un producto. El importe se acredita en el medio de pago original cuando se aprueba la devolución."
+  },
+  {
+    "id": 2,
+    "title": "Seguimiento de un envío",
+    "body": "El correo de despacho incluye un código de seguimiento. Consultá el estado del paquete con ese código en el sitio del transportista."
+  },
+  {
+    "id": 3,
+    "title": "Cambiar el domicilio de entrega",
+    "body": "Editá la dirección desde el detalle del pedido antes de que salga del depósito. Si el paquete ya salió, contactá al transportista."
+  },
+  {
+    "id": 4,
+    "title": "Descargar la factura",
+    "body": "Entrá en el historial de compras, abrí el pedido y elegí la opción de descarga de la factura en PDF."
+  },
+  {
+    "id": 5,
+    "title": "Activar las notificaciones de stock",
+    "body": "En la página de un producto agotado, activá el aviso de disponibilidad. Te enviamos un correo cuando vuelve a haber unidades."
+  }
+]
